@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.clarkai966/telefindr-telegram-mcp",
+  "description": "Global 6-language Telegram AI search MCP server for active channels, cloud files, and crypto CA.",
+  "repository": {
+    "url": "https://github.com/clarkai966/telefindr-telegram-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://telefindr.com",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "telefindr-telegram-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
