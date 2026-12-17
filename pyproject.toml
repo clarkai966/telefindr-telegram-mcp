@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telefindr-telegram-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP Server for searching global Telegram channels, groups, cloud files, and crypto CA alpha via TeleFindr (@TeleFindrBot)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+keywords = ["mcp", "telegram", "search", "solana", "ton", "web3", "osint", "claude", "cursor"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://telefindr.com"
+Repository = "https://github.com/clarkai966/telefindr-telegram-mcp"
+Issues = "https://github.com/clarkai966/telefindr-telegram-mcp/issues"
+
+[project.scripts]
+telefindr-telegram-mcp = "telefindr_telegram_mcp.server:main"
