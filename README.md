@@ -2,6 +2,8 @@
 
 [![clarkai966/telefindr-telegram-mcp MCP server](https://glama.ai/mcp/servers/clarkai966/telefindr-telegram-mcp/badges/score.svg)](https://glama.ai/mcp/servers/clarkai966/telefindr-telegram-mcp)
 ![TeleFindr Verified Index](https://telefindr.com/badge/machinelearning9.svg)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-clarkai966-telefindr-telegram-mcp-29a57a3a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-clarkai966-telefindr-telegram-mcp-29a57a3a)
+
 
 Zero-dependency **Model Context Protocol (MCP)** server — plus a **Zero-Install Remote Streamable HTTP MCP Endpoint (`https://telefindr.com/mcp`)** — enabling Claude, Cursor, Windsurf, Cline, and AI agents to search **3.1M+ verified active global Telegram channels, groups & 156M+ indexed posts** across **English, Russian, Arabic, Spanish, Portuguese, and Persian** via [TeleFindr](https://telefindr.com) ([@TeleFindrBot](https://t.me/TeleFindrBot?start=src_mcp)).
 
